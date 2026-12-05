@@ -192,37 +192,115 @@ input[type="number"] {
   overflow: hidden;
 }
 
-
 body.nutrition-page {
-    background-image: url('Nutrition_health.jpg');
-    background-size: cover;
-    background-position: center center;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-    min-height: 100vh;
+  background-image: url("Nutrition_health.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
 }
-
 
 body.nutrition-page .card-box img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: 350px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 6px;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
 }
-
 
 .nutrition-img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: 350px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 8px;
-    box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: var(--primary-blue);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--secondary-green);
+  box-shadow: 0 0 5px rgba(22, 163, 74, 0.5);
+}
+
+.email-link {
+  color: var(--secondary-green);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.email-link:hover {
+  text-decoration: underline;
 }
 
 
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.resource-card {
+  border-top: 5px solid var(--primary-blue);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.resource-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 15px;
+  background-color: var(--primary-blue);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9em;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.resource-btn:hover {
+  background-color: var(--secondary-green);
+}
+.video-container {
+    text-align: center;
+    border-top: 5px solid var(--secondary-green);
+}
+
+.video-container video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 15px;
+    border: 2px solid var(--primary-blue);
+}
